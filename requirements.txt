@@ -1,0 +1,5 @@
+Node.js >= 18.x
+npm >= 9.x
+Next.js
+React.js
+Tailwind CSS
